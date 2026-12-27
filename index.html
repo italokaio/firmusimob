@@ -202,40 +202,10 @@
   .investidores .faixa img { width: 100%; height: 100%; object-fit: cover; object-position: center 55%; }
   .investidores .conteudo { padding-block: clamp(64px, 8vw, 112px); }
   .investidores .cabeca h2 { color: #fff; }
-  .investidores .cabeca p { color: #B6C3D1; }
-  .caminhos { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(28px, 4vw, 64px); }
-  .caminho { border-top: 1px solid var(--ceu); padding-top: 26px; }
-  .caminho h3 { color: #fff; font-size: clamp(1.5rem, 2.2vw, 1.9rem); }
-  .caminho p { margin-top: 14px; color: #C9D3DE; max-width: 52ch; }
-  .caminho .btn { margin-top: 26px; }
-  .etapas-titulo { margin-top: clamp(56px, 7vw, 88px); font-family: var(--serif); font-size: 1.4rem; color: #fff; }
-  .etapas {
-    list-style: none; margin: 22px 0 0; padding: 0;
-    display: grid; grid-template-columns: repeat(4, 1fr); gap: 0;
-    border-top: 1px solid var(--linha-escura);
-    counter-reset: etapa;
-  }
-  .etapas li {
-    counter-increment: etapa; padding: 24px 24px 8px 0;
-  }
-  .etapas li + li { padding-left: 24px; border-left: 1px solid var(--linha-escura); }
-  .etapas li::before {
-    content: counter(etapa); display: block;
-    font-family: var(--serif); font-size: 2.4rem; line-height: 1; color: var(--ceu); margin-bottom: 14px;
-  }
-  .etapas strong { display: block; color: #fff; font-weight: 600; }
-  .etapas span { display: block; margin-top: 6px; color: #B6C3D1; font-size: .96rem; }
-  @media (max-width: 900px) {
-    .caminhos { grid-template-columns: 1fr; }
-    .etapas { grid-template-columns: 1fr 1fr; }
-    .etapas li:nth-child(3) { padding-left: 0; border-left: 0; }
-    .etapas li:nth-child(n+3) { border-top: 1px solid var(--linha-escura); }
-  }
-  @media (max-width: 520px) {
-    .etapas { grid-template-columns: 1fr; }
-    .etapas li, .etapas li + li { padding-left: 0; border-left: 0; }
-    .etapas li + li { border-top: 1px solid var(--linha-escura); }
-  }
+  
+  .investidores .cabeca { margin-bottom: 0; align-items: start; }
+  .invest-texto p { color: #C9D3DE; max-width: 48ch; justify-self: start; }
+  .invest-texto .btn { margin-top: 28px; }
 
   /* ---------- Lançamentos ---------- */
   .lancamentos { padding-block: clamp(72px, 9vw, 120px); }
@@ -437,29 +407,11 @@
     <div class="conteudo">
       <div class="cabeca">
         <h2>Para quem investe</h2>
-        <p>Compramos apartamentos no Entorno do DF, reformamos e vendemos com financiamento. Há dois jeitos de investir com a gente.</p>
-      </div>
-
-      <div class="caminhos">
-        <div class="caminho">
-          <h3>Comprar para alugar</h3>
-          <p>O H02 e o B 102 estão prontos, sem obra pela frente. O comprador pode financiar até 80% do valor e colocar o apartamento para alugar logo depois da entrega das chaves.</p>
+        <div class="invest-texto">
+          <p>O H02 e o B 102 estão prontos, sem obra pela frente. Dá para financiar até 80% do valor e colocar o apartamento para alugar logo depois da entrega das chaves.</p>
           <a class="btn btn-claro js-zap" href="https://wa.me/556184814437" data-msg="Olá! Vim pelo site da Firmus e quero comprar um apartamento na Cidade Ocidental para investir.">Conversar sobre comprar para investir</a>
         </div>
-        <div class="caminho">
-          <h3>Ser parceiro nas próximas operações</h3>
-          <p>Recebemos investidores para entrar com capital nas próximas compras de apartamentos. Cada operação tem contrato de investimento e prazo definidos antes do início.</p>
-          <a class="btn btn-contorno js-zap" href="https://wa.me/556184814437" data-msg="Olá! Vim pelo site da Firmus e quero saber como ser parceiro investidor nas próximas operações.">Quero ser parceiro investidor</a>
-        </div>
       </div>
-
-      <p class="etapas-titulo">Como funciona uma operação</p>
-      <ol class="etapas">
-        <li><strong>Escolha do imóvel</strong><span>Selecionamos apartamentos com preço abaixo do mercado.</span></li>
-        <li><strong>Compra e documentação</strong><span>Fazemos a compra, o registro e toda a documentação.</span></li>
-        <li><strong>Reforma</strong><span>Reformamos o apartamento para ser entregue pronto para morar.</span></li>
-        <li><strong>Venda</strong><span>Vendemos ao comprador final com financiamento da Caixa.</span></li>
-      </ol>
     </div>
   </section>
 
@@ -547,7 +499,6 @@
           <select name="interesse">
             <option>Comprar para morar</option>
             <option>Comprar para investir</option>
-            <option>Ser parceiro investidor</option>
             <option>Lançamento com Minha Casa Minha Vida</option>
             <option>Alugar um imóvel</option>
           </select>
